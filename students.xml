@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students>
+  <student>
+    <name>John</name>
+    <score>78</score>
+    <department>Cybersecurity</department>
+  </student>
+  <student>
+    <name>Mary</name>
+    <score>85</score>
+    <department>Computer Science</department>
+  </student>
+  <student>
+    <name>levis</name>
+    <score>69</score>
+    <department>Engineering</department>
+  </student>
+</students>
